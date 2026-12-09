@@ -1,0 +1,142 @@
+﻿"Cube Title","Product Id","CANSIM Id",URL,"Cube Notes","Archive Status",Frequency,"Start Reference Period","End Reference Period","Total number of dimensions"
+"Labour force characteristics by province, territory and economic region, annual","14100464",,"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410046401",1;3;4;5;18,"CURRENT - a cube available to the public and that is current","Annual","2011-01-01","2025-01-01","2",
+
+"Dimension ID","Dimension name","Dimension Notes","Dimension Definitions"
+"1","Geography",6,""
+"2","Labour force characteristics",,""
+
+"Dimension ID","Member Name","Classification Code","Member ID","Parent Member ID",Terminated,"Member Notes","Member Definitions"
+"1","Newfoundland and Labrador","[10]","2","1","",,
+"1","Prince Edward Island","[11]","6","1","",,
+"1","Nova Scotia","[12]","7","1","",,
+"1","New Brunswick","[13]","13","1","",,
+"1","Quebec","[24]","19","1","",,
+"1","Ontario","[35]","36","1","",,
+"1","Manitoba","[46]","48","1","",,
+"1","Saskatchewan","[47]","55","1","",,
+"1","Alberta","[48]","61","1","",,
+"1","British Columbia","[59]","69","1","",,
+"1","Yukon","[6010]","77","1","",3,
+"1","Northwest Territories","[6110]","78","1","",4,
+"1","Nunavut","[6210]","79","1","",5,
+"1","Avalon Peninsula, Newfoundland and Labrador","[1010]","3","2","",,
+"1","South Coast-Burin Peninsula and Notre Dame-Central-Bonavista Bay, Newfoundland and Labrador","","4","2","",,
+"1","West Coast-Northern Peninsula-Labrador, Newfoundland and Labrador","[1030]","5","2","",,
+"1","Cape Breton, Nova Scotia","[1210]","8","7","",,
+"1","North Shore, Nova Scotia","[1220]","9","7","",,
+"1","Annapolis Valley, Nova Scotia","[1230]","10","7","",,
+"1","Southern, Nova Scotia","[1240]","11","7","",,
+"1","Halifax, Nova Scotia","[1250]","12","7","",,
+"1","Campbellton-Miramichi, New Brunswick","[1310]","14","13","",,
+"1","Moncton-Richibucto, New Brunswick","[1320]","15","13","",,
+"1","Saint John-St. Stephen, New Brunswick","[1330]","16","13","",,
+"1","Fredericton-Oromocto, New Brunswick","[1340]","17","13","",,
+"1","Edmundston-Woodstock, New Brunswick","[1350]","18","13","",,
+"1","Gaspésie-Îles-de-la-Madeleine, Quebec","[2410]","20","19","",,
+"1","Bas-Saint-Laurent, Quebec","[2415]","21","19","",,
+"1","Capitale-Nationale, Quebec","[2420]","22","19","",,
+"1","Chaudière-Appalaches, Quebec","[2425]","23","19","",,
+"1","Estrie, Quebec","[2430]","24","19","",,
+"1","Centre-du-Québec, Quebec","[2433]","25","19","",,
+"1","Montérégie, Quebec","[2435]","26","19","",,
+"1","Montréal, Quebec","[2440]","27","19","",,
+"1","Laval, Quebec","[2445]","28","19","",,
+"1","Lanaudière, Quebec","[2450]","29","19","",,
+"1","Laurentides, Quebec","[2455]","30","19","",,
+"1","Outaouais, Quebec","[2460]","31","19","",,
+"1","Abitibi-Témiscamingue, Quebec","[2465]","32","19","",,
+"1","Mauricie, Quebec","[2470]","33","19","",,
+"1","Saguenay-Lac-Saint-Jean, Quebec","[2475]","34","19","",,
+"1","Côte-Nord and Nord-du-Québec, Quebec","","35","19","",,
+"1","Ottawa, Ontario","[3510]","37","36","",,
+"1","Kingston-Pembroke, Ontario","[3515]","38","36","",,
+"1","Muskoka-Kawarthas, Ontario","[3520]","39","36","",,
+"1","Toronto, Ontario","[3530]","40","36","",,
+"1","Kitchener-Waterloo-Barrie, Ontario","[3540]","41","36","",,
+"1","Hamilton-Niagara Peninsula, Ontario","[3550]","42","36","",,
+"1","London, Ontario","[3560]","43","36","",,
+"1","Windsor-Sarnia, Ontario","[3570]","44","36","",,
+"1","Stratford-Bruce Peninsula, Ontario","[3580]","45","36","",,
+"1","Northeast, Ontario","[3590]","46","36","",,
+"1","Northwest, Ontario","[3595]","47","36","",,
+"1","Southeast, Manitoba","[4610]","49","48","",,
+"1","South Central and North Central, Manitoba","","50","48","",,
+"1","Southwest, Manitoba","[4630]","51","48","",,
+"1","Winnipeg, Manitoba","[4650]","52","48","",,
+"1","Interlake, Manitoba","[4660]","53","48","",,
+"1","Parklands and Northern, Manitoba","","54","48","",,
+"1","Regina-Moose Mountain, Saskatchewan","[4710]","56","55","",,
+"1","Swift Current-Moose Jaw, Saskatchewan","[4720]","57","55","",,
+"1","Saskatoon-Biggar, Saskatchewan","[4730]","58","55","",,
+"1","Yorkton-Melville, Saskatchewan","[4740]","59","55","",,
+"1","Prince Albert and Northern, Saskatchewan","","60","55","",,
+"1","Lethbridge-Medicine Hat, Alberta","[4810]","62","61","",,
+"1","Camrose-Drumheller, Alberta","[4820]","63","61","",,
+"1","Calgary, Alberta","[4830]","64","61","",,
+"1","Banff-Jasper-Rocky Mountain House and Athabasca-Grande Prairie-Peace River, Alberta","","65","61","",,
+"1","Red Deer, Alberta","[4850]","66","61","",,
+"1","Edmonton, Alberta","[4860]","67","61","",,
+"1","Wood Buffalo-Cold Lake, Alberta","[4880]","68","61","",17,
+"1","Vancouver Island and Coast, British Columbia","[5910]","70","69","",,
+"1","Lower Mainland-Southwest, British Columbia","[5920]","71","69","",,
+"1","Thompson-Okanagan, British Columbia","[5930]","72","69","",,
+"1","Kootenay, British Columbia","[5940]","73","69","",,
+"1","Cariboo, British Columbia","[5950]","74","69","",,
+"1","North Coast and Nechako, British Columbia","","75","69","",,
+"1","Northeast, British Columbia","[5980]","76","69","",,
+"1","Canada","[11124]","1","","",2,
+"2","Labour force","","2","1","",8,
+"2","Not in labour force","","7","1","",13,
+"2","Employment","","3","2","",9,
+"2","Unemployment","","6","2","",12,
+"2","Full-time employment","","4","3","",10,
+"2","Part-time employment","","5","3","",11,
+"2","Population","","1","","",7,
+"2","Unemployment rate","","8","","",14,
+"2","Participation rate","","9","","",15,
+"2","Employment rate","","10","","",16,
+
+Symbol Legend
+Description,Symbol
+"not available for a specific reference period","..",
+"less than the limit of detection","<LOD",
+"value rounded to 0 (zero) where there is a meaningful distinction between true zero and the value that was rounded","0s",
+"data quality: excellent","A",
+"data quality: very good","B",
+"data quality: good","C",
+"data quality: acceptable","D",
+"use with caution","E",
+"too unreliable to be published","F",
+"not applicable","...",
+"preliminary","p",
+"revised","r",
+"suppressed to meet the confidentiality requirements of the Statistics Act","x",
+"terminated","t",
+
+"Survey Code","Survey Name"
+"3701","Labour Force Survey"
+
+"Subject Code","Subject Name"
+"14","Labour"
+
+"Note ID",Note
+1,"To ensure respondent confidentiality, estimates below a certain threshold are suppressed. For Canada, Quebec, Ontario, Alberta and British Columbia suppression is applied to all data below 1,500. The threshold level for Newfoundland and Labrador, Nova Scotia, New Brunswick, Manitoba and Saskatchewan is 500, while in Prince Edward Island, estimates under 200 are suppressed. Census metropolitan areas (CMAs) and economic regions (ERs) use their respective provincial suppression levels mentioned above. Estimates are based on smaller sample sizes the more detailed the table becomes, which could result in lower data quality. "
+2,"Estimates for Canada are a sum of the provincial totals and exclude estimates from Yukon, the Northwest Territories and Nunavut."
+3,"Since 1992, the Labour Force Survey (LFS) has been conducted in the Yukon, using an alternative methodology that accommodates some of the operational difficulties inherent to remote locales. These estimates are not included in the national totals. In 1995, the LFS in the Yukon underwent a sample redesign. One result of the redesign was that the covered population increased from 85% to 92%, which is reflected by the sharp increase in the three month moving averages estimates of January, February and March of 1995 for all the level estimates. Users are therefore warned to be cautious when comparing estimates before January 1995 to estimates for January 1995 and forward."
+4,"Since 2001, the Labour force survey has been administered in the Northwest Territories, using an alternative methodology that accommodates some of the operational difficulties inherent to remote locales. These estimates are not included in national totals."
+5,"Since 2004, the Labour force survey (LFS) has been administered in Nunavut, using an alternative methodology that accommodates some of the operational difficulties inherent to remote locales. These estimates are not included in national totals. From 2004 to 2007, estimates represent about 70% of all Nunavut residents aged 15 and over. Starting in 2008, coverage was extended to 92%. Because of the large difference in coverage, users are recommended not to compare estimates prior to 2008 with data afterwards. Estimates from 2004 to 2007 are based on the 10 largest communities in Nunavut: Iqaluit, Rankin Inlet, Cambridge Bay, Kugluktuk, Baker Lake, Arviat, Pond Inlet, Cape Dorset, Pangnirtung, Igloolik. Estimates from 2008 to present cover the above communities as well as: Taloyoak, Gjoa Haven, Kugaaruk, Coral Harbour, Repulse Bay, Qikiqtarjuaq, Arctic Bay, Hall Beach, Clyde River."
+6,"An economic region is a geographical unit generally composed of several census divisions within a province. While 73 regions are defined for the purposes of sampling, some areas are too small to enable production of independent estimates from the survey. These small regions are grouped with a neighbouring region with similar economic characteristics. In the case of Prince Edward Island, the province constitutes one economic region. For geographic descriptions of economic regions, refer to the <a href="https://www150.statcan.gc.ca/n1/en/catalogue/71-543-G#wb-auto-2" rel="external noopener noreferrer" target="_blank">Guide to the Labour Force Survey (opens new window)</a>."
+7,"Number of persons of working age, 15 years and over. Estimates in thousands, rounded to the nearest hundred."
+8,"Number of civilian, non-institutionalized persons 15 years of age and over who, during the reference week, were employed or unemployed. Estimates in thousands, rounded to the nearest hundred."
+9,"Number of persons who, during the reference week, worked for pay or profit, or performed unpaid family work or had a job but were not at work due to own illness or disability, personal or family responsibilities, labour dispute, vacation, or other reason. Those persons on layoff and persons without work but who had a job to start at a definite date in the future are not considered employed. Estimates in thousands, rounded to the nearest hundred."
+10,"Full-time employment consists of persons who usually work 30 hours or more per week at their main or only job. Estimates in thousands, rounded to the nearest hundred."
+11,"Part-time employment consists of persons who usually work less than 30 hours per week at their main or only job. Estimates in thousands, rounded to the nearest hundred."
+12,"Number of persons who, during the reference week, were without work, had looked for work in the past four weeks, and were available for work. Those persons on layoff or who had a new job to start in four weeks or less are considered unemployed. Estimates in thousands, rounded to the nearest hundred."
+13,"Persons in the civilian non-institutional population 15 years of age and over who, during the reference week, were neither employed nor unemployed. Estimates in thousands, rounded to the nearest hundred."
+14,"The unemployment rate is the number of unemployed persons expressed as a percentage of the labour force. The unemployment rate for a particular group (age, gender, marital status, etcetera.) is the number unemployed in that group expressed as a percentage of the labour force for that group. Estimates are percentages, rounded to the nearest tenth."
+15,"The participation rate is the number of labour force participants expressed as a percentage of the population 15 years of age and over. The participation rate for a particular group (age, gender, marital status, etcetera.) is the number of labour force participants in that group expressed as a percentage of the population for that group. Estimates are percentages, rounded to the nearest tenth."
+16,"The employment rate is the number of persons employed expressed as a percentage of the population 15 years of age and over. The employment rate for a particular group (age, gender, marital status, etcetera.) is the number employed in that group expressed as a percentage of the population for that group. Estimates are percentages, rounded to the nearest tenth."
+17,"As a result of wildfires affecting northern Alberta, the Labour Force Survey (LFS) data for the census agglomeration of Wood Buffalo were not collected from May to July 2016. Using standard statistical techniques, missing data were replaced by substituted values taken from similar respondents in surrounding areas. These substituted values were used in the calculation of 2016 annual averages for the economic region of Wood Buffalo-Cold Lake."
+18,"This new table replaces archived table 14-10-0393."
+
+"Correction ID","Correction Date","Correction Note"
